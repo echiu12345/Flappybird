@@ -1,0 +1,10 @@
+{
+  "algorithm": "Double DQN",
+  "double_dqn": true,
+  "completed_episodes": 8839,
+  "total_steps": 1226403,
+  "best_training_score": 39,
+  "best_greedy_mean": 32.75,
+  "interrupted": true,
+  "elapsed_seconds": 1409.953999999998
+}

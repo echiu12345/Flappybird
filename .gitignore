@@ -1,0 +1,40 @@
+# Git metadata backups (keep locally for recovery)
+/.git-archives/
+/.git-backup/
+
+# Python environments and generated caches
+.venv/
+.venv-*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local temporary files
+/tmp/
+*.tmp
+*.log
+
+# Model weights and intermediate checkpoints; keep metrics and plots tracked
+*.pt
+*.pth
+*.ckpt
+checkpoint_*.pt
+evaluation_[0-9]*.json
+
+# Local editor, OS and credential files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key

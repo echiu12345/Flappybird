@@ -1,0 +1,35 @@
+# =========================
+# Reinforcement Learning
+# =========================
+
+# Intermediate model checkpoints
+checkpoint_*.pt
+
+# Intermediate evaluation results
+evaluation_[0-9]*.json
+
+# =========================
+# Python
+# =========================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# =========================
+# IDE and OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Sensitive files
+# =========================
+.env
+
+# Ignore experimental model weights
+runs/**/*.pt
