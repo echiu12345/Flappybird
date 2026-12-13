@@ -17,6 +17,7 @@ __pycache__/
 
 # Local temporary files
 /tmp/
+/reports/archive/
 *.tmp
 *.log
 
@@ -24,8 +25,7 @@ __pycache__/
 *.pt
 *.pth
 *.ckpt
-checkpoint_*.pt
-evaluation_[0-9]*.json
+**/checkpoints/evaluation_[0-9]*.json
 
 # Local editor, OS and credential files
 .vscode/

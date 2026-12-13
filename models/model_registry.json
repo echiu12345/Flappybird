@@ -1,0 +1,257 @@
+{
+  "note": "Local weight inventory; weights are not tracked by Git.",
+  "models": [
+    {
+      "run": "ddqn_mem100k_seed123",
+      "weights": "models/ddqn_mem100k_seed123/best_flappy_bird_dqn.pt",
+      "algorithm": "Double DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/ddqn_mem100k_seed123/config.json",
+      "figures": "reports/figures/ddqn_mem100k_seed123"
+    },
+    {
+      "run": "ddqn_mem100k_seed123",
+      "weights": "models/ddqn_mem100k_seed123/flappy_bird_dqn_final.pt",
+      "algorithm": "Double DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/ddqn_mem100k_seed123/config.json",
+      "figures": "reports/figures/ddqn_mem100k_seed123"
+    },
+    {
+      "run": "ddqn_mem100k_seed42",
+      "weights": "models/ddqn_mem100k_seed42/best_flappy_bird_dqn.pt",
+      "algorithm": "Double DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/ddqn_mem100k_seed42/config.json",
+      "figures": "reports/figures/ddqn_mem100k_seed42"
+    },
+    {
+      "run": "ddqn_mem100k_seed42",
+      "weights": "models/ddqn_mem100k_seed42/flappy_bird_dqn_final.pt",
+      "algorithm": "Double DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/ddqn_mem100k_seed42/config.json",
+      "figures": "reports/figures/ddqn_mem100k_seed42"
+    },
+    {
+      "run": "ddqn_mem100k_seed456",
+      "weights": "models/ddqn_mem100k_seed456/best_flappy_bird_dqn.pt",
+      "algorithm": "Double DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/ddqn_mem100k_seed456/config.json",
+      "figures": "reports/figures/ddqn_mem100k_seed456"
+    },
+    {
+      "run": "ddqn_mem100k_seed456",
+      "weights": "models/ddqn_mem100k_seed456/flappy_bird_dqn_final.pt",
+      "algorithm": "Double DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/ddqn_mem100k_seed456/config.json",
+      "figures": "reports/figures/ddqn_mem100k_seed456"
+    },
+    {
+      "run": "dqn_20261005_164018_386084",
+      "weights": "models/dqn_20261005_164018_386084/best_flappy_bird_dqn.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_20261005_164018_386084/config.json",
+      "figures": "reports/figures/dqn_20261005_164018_386084"
+    },
+    {
+      "run": "dqn_20261005_164018_386084",
+      "weights": "models/dqn_20261005_164018_386084/flappy_bird_dqn_final.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_20261005_164018_386084/config.json",
+      "figures": "reports/figures/dqn_20261005_164018_386084"
+    },
+    {
+      "run": "dqn_lr5e5_mem100k_seed42",
+      "weights": "models/dqn_lr5e5_mem100k_seed42/best_flappy_bird_dqn.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_lr5e5_mem100k_seed42/config.json",
+      "figures": "reports/figures/dqn_lr5e5_mem100k_seed42"
+    },
+    {
+      "run": "dqn_lr5e5_mem100k_seed42",
+      "weights": "models/dqn_lr5e5_mem100k_seed42/flappy_bird_dqn_final.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_lr5e5_mem100k_seed42/config.json",
+      "figures": "reports/figures/dqn_lr5e5_mem100k_seed42"
+    },
+    {
+      "run": "dqn_mem100k_seed123",
+      "weights": "models/dqn_mem100k_seed123/best_flappy_bird_dqn.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_mem100k_seed123/config.json",
+      "figures": "reports/figures/dqn_mem100k_seed123"
+    },
+    {
+      "run": "dqn_mem100k_seed123",
+      "weights": "models/dqn_mem100k_seed123/flappy_bird_dqn_final.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_mem100k_seed123/config.json",
+      "figures": "reports/figures/dqn_mem100k_seed123"
+    },
+    {
+      "run": "dqn_mem100k_seed42",
+      "weights": "models/dqn_mem100k_seed42/best_flappy_bird_dqn.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_mem100k_seed42/config.json",
+      "figures": "reports/figures/dqn_mem100k_seed42"
+    },
+    {
+      "run": "dqn_mem100k_seed42",
+      "weights": "models/dqn_mem100k_seed42/flappy_bird_dqn_final.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_mem100k_seed42/config.json",
+      "figures": "reports/figures/dqn_mem100k_seed42"
+    },
+    {
+      "run": "dqn_mem100k_seed456",
+      "weights": "models/dqn_mem100k_seed456/best_flappy_bird_dqn.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_mem100k_seed456/config.json",
+      "figures": "reports/figures/dqn_mem100k_seed456"
+    },
+    {
+      "run": "dqn_mem100k_seed456",
+      "weights": "models/dqn_mem100k_seed456/flappy_bird_dqn_final.pt",
+      "algorithm": "DQN",
+      "architecture": [
+        12,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 69634,
+      "config": "data/experiments/dqn_mem100k_seed456/config.json",
+      "figures": "reports/figures/dqn_mem100k_seed456"
+    },
+    {
+      "run": "legacy",
+      "weights": "models/legacy/best_flappy_bird_dqn.pt",
+      "algorithm": "unknown legacy",
+      "architecture": [
+        180,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 112642,
+      "config": null,
+      "figures": "reports/figures/legacy"
+    },
+    {
+      "run": "legacy",
+      "weights": "models/legacy/flappy_bird_dqn_final.pt",
+      "algorithm": "unknown legacy",
+      "architecture": [
+        180,
+        256,
+        256,
+        2
+      ],
+      "parameter_count": 112642,
+      "config": null,
+      "figures": "reports/figures/legacy"
+    }
+  ]
+}
